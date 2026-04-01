@@ -49,7 +49,7 @@ npm run dev
 Open browser: http://127.0.0.1:8000
 Create, edit, and delete posts easily
 💼 Author
-<h1>Sarim Ghori
+<h4>Sarim Ghori<h4>
 
 ⭐ Note
 
