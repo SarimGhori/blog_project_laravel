@@ -24,10 +24,6 @@ A simple full-stack CRUD application built with Laravel and Vue.js.
 
 ---
 
-## 📷 Preview
-
-(Add your project screenshot here)
-
 ---
 
 ## ⚙️ Installation
