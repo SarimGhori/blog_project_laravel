@@ -49,7 +49,7 @@ npm run dev
 Open browser: http://127.0.0.1:8000
 Create, edit, and delete posts easily
 💼 Author
-<h4>Sarim Ghori<h4>
+Muhammad Sarim Khan
 
 ⭐ Note
 
@@ -62,4 +62,4 @@ This project is built for learning full-stack development using Laravel and Vue.
 
 👉 Replace this:
 ```md
-Sarim Ghori 
+Muhammad Sarim Khan 
